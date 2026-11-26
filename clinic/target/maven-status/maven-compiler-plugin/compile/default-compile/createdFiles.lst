@@ -1,0 +1,15 @@
+kigali\clinic\rw\repository\AppointmentRepository.class
+kigali\clinic\rw\domain\Presicription.class
+kigali\clinic\rw\controller\PresicriptionController.class
+kigali\clinic\rw\repository\SpecializationRepository.class
+kigali\clinic\rw\domain\Doctor.class
+kigali\clinic\rw\domain\Specialization.class
+kigali\clinic\rw\service\PrescriptionService.class
+kigali\clinic\rw\repository\PatientRepository.class
+kigali\clinic\rw\domain\Office.class
+kigali\clinic\rw\domain\Patient.class
+kigali\clinic\rw\repository\OfficeRepository.class
+kigali\clinic\rw\repository\PresicriptionRepository.class
+kigali\clinic\rw\domain\Appointment.class
+kigali\clinic\rw\ClinicApplication.class
+kigali\clinic\rw\domain\AppointmentStatus.class
