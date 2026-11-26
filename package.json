@@ -1,0 +1,9 @@
+{
+  "name": "library-frontend-completed",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix library-frontend run dev",
+    "build": "npm --prefix library-frontend run build",
+    "preview": "npm --prefix library-frontend run preview"
+  }
+}
